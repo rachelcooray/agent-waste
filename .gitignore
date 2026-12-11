@@ -1,0 +1,9 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+results*/
+asr_results/
+demo/
+*.zip
+.ipynb_checkpoints/
+whisper-*-si/
